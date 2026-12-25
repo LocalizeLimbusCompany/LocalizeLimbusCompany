@@ -10,7 +10,7 @@ on:
 
 jobs:
   upload_font:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Cancel run if not owner
         if: ${{ github.repository_owner != 'LocalizeLimbusCompany' }}
